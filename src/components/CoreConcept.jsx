@@ -10,7 +10,7 @@
 // }
 
 //  short version
-export default function CoreConcepts({image, title, description}) {
+export default function CoreConcept({image, title, description}) {
   return (
     <li>
       <img src={image} alt={title} />
